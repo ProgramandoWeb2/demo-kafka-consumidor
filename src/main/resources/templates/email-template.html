@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- saved from url=(0097)https://aulavirtual.idat.edu.pe/pluginfile.php/1510729/mod_resource/content/0/email-template.html -->
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>Email Template</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .header {
+            background-color: #150953;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        .content {
+            padding: 20px;
+        }
+        .footer {
+            background-color: #f1f1f1;
+            color: #666;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+    <h1 th:text="${subject}"></h1>
+</div>
+<div class="content">
+    <p th:text="${message}"></p>
+</div>
+<div class="footer">
+    <p>© 2025 - CIBERTEC</p>
+</div>
+
+</body></html>
